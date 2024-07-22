@@ -1,5 +1,5 @@
 ## Basics
-*  [Installation](https://github.com/easydiffusion/easydiffusion#installation)
+*  [Installation](https://github.com/easydiffusion/easydiffusion/wiki/Installation)
 *  [[How to Use]]
 *  [[Writing Prompts]]
 *  [[Image Modifiers]]
