@@ -45,12 +45,6 @@ If not stated otherwise in the plugin description, right click on the plugin lin
     Adds all resolutions from 128 to 2048 in steps of 64 to the width and height dropdowns.
     _[Github Repo](https://github.com/JeLuF/stable-diffusion-ui-plugins/)_
 
-- **[Scaled Up Resolutions](https://raw.githubusercontent.com/superskirv/stable-diffusion-ui-plugins/main/Ski-ScaleResolutions.plugin.js) by [Super.Skirv](https://github.com/superskirv)**
-
-    Overwrites or Appends all resolutions from 128 to 2048 in steps of 64 to the width and height dropdowns.
-    This will also Overwrites or Append paired resolutions to the bottom of the list of resolutions. Example I want images that are similar ratio to 768x512, or 3:2, or 3 divided by 2, which is 1.5. So this will search for any resolutions ratios below a set max(default 2048) size, that are exactly 1.5(960x640), or close enough at 1.476(1984x1344), configurable to be any percent, default is 3 percent different, or set it to 0 for exact ratio only. Once it finds a pair it will add it to the bottom of the resolution list with the title "Pair 1-NUM", just match both width and height with its pair and your good.
-    _[Github Repo](https://github.com/superskirv/stable-diffusion-ui-plugins/)_
-
 - **[DateFolders](https://raw.githubusercontent.com/JeLuF/stable-diffusion-ui-plugins/main/DateFolders.plugin.js) by [JeLuF](https://github.com/JeLuF)**
 
     Changes how autosave's session folders are named. The folders will have names like _2022_11_05T18_58_05_757Z_ instead of _1667674597680_.
