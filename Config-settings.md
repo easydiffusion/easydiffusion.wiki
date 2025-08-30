@@ -1,3 +1,5 @@
+`config.yaml` should be in Easy Diffusion's folder. For e.g. `C:\path\to\EasyDiffusion`. DO NOT put `config.yaml` in the scripts folder!
+
 # Installation time settings
 ## Network ports
 During installation, the installer tries to start a web server on port `0.0.0.0:9000`. If this port is already in use, the startup will fail. You can change the port that the installer will use by creating a file `config.yaml` in the EasyDiffusion directory before starting EasyDiffusion:
